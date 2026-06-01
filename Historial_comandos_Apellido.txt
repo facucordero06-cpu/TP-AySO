@@ -1,0 +1,141 @@
+echo "messi es el mejor"
+echo $HOME
+MAN ECHO
+man echo
+man man
+pwd
+ls
+whoami
+ls-l
+ls -l
+mkdir clase4 113
+ls -l
+pwd
+cat > archivo1.txt
+ls -ol
+cat archivo1.txt
+cat > archivo2.txt
+ls -l
+cat > archivo1.txt archivo2.txt > archivo3.txt
+ls -l
+cat archivo3.txt
+grep linea4 archivo3.txt
+grep linea5 archivo3.txt
+cd ssh
+cd .ssh
+ls -l
+ssh-keygen -t ed25519
+cat $HOME/.ssh/*.pub
+cd
+mkdir repogit
+cd repogit
+git clone git@github.com:facucordero06-cpu/TP-AySO.git
+pwd
+ls -l
+cat /etc/os-release
+ster deployment.
+Expanded Security Maintenance for Applications is not enabled.
+ssh-keygen -t ed25519
+cat $HOME/.ssh/*.pub
+Cd
+cd
+mkdir repogit
+cd repogit
+git clone  git@github.com:facucordero06-cpu/TP-AySO.git
+cd TP-AySO
+pwd
+ls -l
+cat /etc/os-release
+man grep
+grep HOME_URL /etc/os-release
+grep home_url /etc/os-release 
+grep -i Home_url /etc/os-release >
+gep -i Home_url /etc/os-release > datos_url.txt
+grep -i Home_url /etc/os-release > datos-url.txt
+grep -i Home_url /etc/os-release > datos_url.txt
+whoami
+echo "Usuario=$(whoami)" > datos_usuarios.txt
+ls
+git add .
+git config --global user.email "facucordero06@gmail.com"
+git commit -m "ADD: agregado 1er ejercicio sobre datos_usuarios.txt"
+git config --global user.email "tu_mail@gmail.com"
+ssh-keygen -t ed25519
+cat $HOME/.ssh/*.pub
+git clone git@github.com:facucordero06-cpu/TP-AySO1.git
+cd TP-AYSO1
+CD TP-AySO1
+cd TP-AySO1
+cd
+mkdir repogit
+cd
+cd repogit
+cd TP-AySO
+pwd
+ls -l
+cat /etc/os-release
+man grep
+grep HOME_URL /etc/os-release
+grep home_url /etc/os-release
+grep <parámetro> Home_url /etc/os-releas
+grep -i Home_url /etc/os-release
+grep -i Home_url /etc/os-release >
+grep -i Home_url /etc/os-release > datos_url.txt
+whoami
+echo “Usuario=$(whoami)” > datos_usuario.txt
+ls
+git add .
+git config --global user.email "facucordero06@gmail.com"
+git config --global user.name "facucordero06-cpu"
+git commit -m "ADD: agregado 1er
+ejercicio sobre datos_usuarios.txt"
+git status
+git push
+grep "model name" /proc/cpuinfo | head -n1 >>
+datos_usuarios.txt
+grep
+tail -n1
+cd repogit
+hhhead cd rpotd  regddd
+pwdcd repogit
+grep "model name" /proc/cpuinfo
+grep "model name" /proc/cpuinfo | head -n1 >>
+datos_usuarios.txt
+git add datos_usuarios.txtgit add datos_usuarios.txt
+git add datos_usuarios.txt
+gitiuooooos.................................
+git commit -m "feat: Añadiendo información de CPU"git push
+git pushgit pushgggggggggipwddd
+pwd
+grep "model name" /proc/cpuinfo | head -n1 >> datos_usuarios.txt
+grep "model name" /proc/cpuinfo | head -n1 >> datos_usuarios.txt
+git add datos_usuarios.txt git commit -m "feat: Añadiendo información de CPU"
+rruebas:~$ epogit/TP-AySO$ uebas:~$ epogit/TP-AySO$ uebas:~$ epogit/TP-AySO$ 
+vagrant@VMPruebas:~$ epogit/TP-AySO$ 
+git push
+ittttthjhhhhhhgrepggggggrrerererrre
+gre
+grep
+grep intel  /proc/cpuinfo | head -n1 >>
+grep intel /proc/cpuinfo | head -n1 >> datos_usuario.txt
+feat: Añadiendo información de CPU
+cat <<EOF >> README.md 
+Alumno : facundo
+Division: 113
+Turno: mañana
+EOF
+
+git add README.md datos_usuarios.txt
+git commit -m "ADD: Añadiendo Readme y datos de usuario"
+git push
+mkdir material
+mkdir material/uni1
+mkdir material/uni2
+mkdir material/uni3
+mkdir material2
+mkdir material2/uni1
+mkdir material2/uni2
+mkdir material2/uni3
+tree ~/material ~/material2
+mkdir -p ~/material{,2}/uni{1,2,3}
+history -a
